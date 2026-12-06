@@ -1,0 +1,512 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #21143d;
+    line-height: 1.6;
+    background-color: #bfb5d9;
+    background-image:
+        radial-gradient(rgba(112, 71, 235, 0.15) 2px, transparent 1px),
+        radial-gradient(circle at 15% 25%, #c4b5fd 0%, transparent 35%),
+        radial-gradient(circle at 85% 75%, #ddd6fe 0%, transparent 40%);
+    background-size: 20px 20px, 100% 100%, 100% 100%;
+    background-attachment: fixed;
+}
+
+
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+main > section {
+    padding: 50px 0;
+}
+
+section > h2,
+aside > h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section > h2::after,
+aside > h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #7047eb;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+header {
+    background-color: #21143d;
+    color: white;
+    background-image: linear-gradient(rgba(33, 20, 61, 0.4), rgba(33, 20, 61, 0.4)), url("h1.jpg");
+    background-size: cover;
+}
+.entete {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+    animation: glissement 3s infinite ease-in-out;
+}
+
+@keyframes glissement {
+    0% {
+        transform: translateX(-10px);
+    }
+    50% {
+        transform: translateX(10px);
+    }
+    100% {
+        transform: translateX(-10px);
+    }
+}
+a.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+
+nav > ul {
+    display: flex;
+    list-style-type: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+.banniere {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.texte-banniere {
+    flex: 1;
+}
+
+.surtitre {
+    color: #a78bfa;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.texte-banniere h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h1 + p {
+    font-size: 18px;
+    color: #ddd6fe;
+}
+
+img.illustration {
+    width: 45%;
+    border-radius: 20px;
+    animation: flottement 3s infinite ease-in-out;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #7047eb;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.bouton:hover {
+    background-color: #5635c5;
+    transform: scale(1.05);
+}
+
+@keyframes flottement {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.technologies {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.technologie {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 5px solid #7047eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.technologie:hover {
+    transform: translateY(-8px);
+}
+
+.technologie h3 {
+    color: #7047eb;
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.technologie p {
+    color: #555;
+}
+
+.technologie p:last-child {
+    margin-bottom: 0;
+}
+
+.liste-metiers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.metier {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.metier:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.metier img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.metier h3 {
+    color: #7047eb;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.metier p {
+    color: #555;
+}
+
+.metier ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: auto;
+}
+
+.metier li {
+    background-color: #f1ebff;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.metier li + li {
+    margin-top: 10px;
+}
+
+.metier strong {
+    color: #5635c5;
+}
+
+.competences {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.competence {
+    flex: 1 1 250px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #7047eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: background-color 0.3s;
+}
+
+.competence:hover {
+    background-color: #e4dafc;
+}
+
+.competence h3 {
+    color: #7047eb;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.competence p {
+    color: #555;
+    margin-bottom: 0;
+}
+
+#video {
+    background-color: white;
+    padding: 30px;
+    margin: 30px 0 50px;
+    border-radius: 15px;
+    box-shadow: 0 4p
+    x 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#video h2 {
+    align-self: flex-start;
+}
+
+#video p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+#video iframe {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+footer {
+    background-color: #21143d;
+    color: white;
+    background-image: linear-gradient(rgba(33, 20, 61, 0.4), rgba(33, 20, 61, 0.4)), url("h1.jpg");
+    background-size: cover;
+}
+
+.pied-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 30px;
+}
+
+.pied-page > div {
+    flex: 1;
+}
+
+footer h3 {
+    color: #a78bfa;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #ddd6fe;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #59466f;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.copyright p {
+    margin: 5px 0;
+}
+
+@media screen and (max-width: 1024px) {
+    .entete {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .banniere {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    img.illustration {
+        width: 70%;
+    }
+
+    .texte-banniere h1 {
+        font-size: 36px;
+    }
+
+    .technologies {
+        flex-direction: column;
+    }
+
+    .liste-metiers {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    nav > ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .banniere {
+        padding: 40px 0;
+    }
+
+    .texte-banniere h1 {
+        font-size: 28px;
+    }
+
+    img.illustration {
+        width: 100%;
+    }
+
+    section > h2,
+    aside > h2 {
+        font-size: 24px;
+    }
+
+    main > section {
+        padding: 30px 0;
+    }
+
+    .liste-metiers {
+        grid-template-columns: 1fr;
+    }
+
+    .competences {
+        flex-direction: column;
+    }
+
+    .competence {
+        flex: auto;
+    }
+
+    #video {
+        padding: 15px;
+    }
+
+    .pied-page {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
+
+.entete {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 15px 5%;
+    box-sizing: border-box;
+    background-image: url(h2.jfif);
+    background-size: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+}
+
+
+header {
+    padding-top: 130px;
+}
+
+
+@media (max-width: 600px) {
+    header {
+        padding-top: 230px;
+    }
+}
+
